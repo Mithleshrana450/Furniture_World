@@ -1,0 +1,54 @@
+.category-page{overflow:hidden}
+.category-hero{--primary-foreground:white;height:clamp(440px,65vw,700px);min-height:440px;position:relative;display:grid;align-items:end;color:white;background:var(--primary);text-shadow:0 1px 3px color-mix(in oklch,var(--foreground) 65%,transparent)}
+.category-hero>img,.category-shade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.category-shade{background:linear-gradient(90deg,color-mix(in oklch,var(--foreground) 68%,transparent),color-mix(in oklch,var(--foreground) 25%,transparent) 68%,transparent)}
+.category-copy{color:white;--primary-foreground:white;position:relative;z-index:1;padding:clamp(2rem,7vw,6rem) var(--gutter);max-width:850px}
+.category-copy h1{font-size:clamp(3rem,8vw,7rem);color:white;margin:0 0 1.2rem;text-shadow:0 1px 3px color-mix(in oklch,var(--foreground) 65%,transparent)}
+.category-copy>p:not(.eyebrow){max-width:550px;color:white;margin:0 0 1.5rem;text-shadow:0 1px 3px color-mix(in oklch,var(--foreground) 65%,transparent)}
+.category-copy .eyebrow{color:white}
+.category-intro{padding:var(--section-space) var(--gutter) 2rem;max-width:var(--content-width);margin:auto}
+.category-intro h2,.category-index h2,.category-contact h2{font-size:clamp(2.5rem,5vw,4.8rem);margin:.5rem 0 1rem}
+.category-intro>p:last-child{max-width:560px;color:var(--muted-foreground)}
+.category-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--layout-gap);padding:1rem var(--gutter) var(--section-space);max-width:var(--content-width);margin:auto}
+.category-tile{position:relative;min-width:0;overflow:hidden;background:var(--secondary);color:var(--foreground);text-decoration:none}
+.category-tile img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 450ms}
+.category-tile:hover img{transform:scale(1.025)}
+.category-tile span{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.1rem;font:1.5rem var(--font-heading)}
+.category-tile b{font:1rem var(--font-body)}
+.category-index{background:var(--secondary);padding:var(--section-space) var(--gutter);display:grid;grid-template-columns:1fr 1fr;gap:var(--layout-gap);align-items:start}
+.category-index>div,.category-index ul{max-width:600px;width:100%;margin:auto}
+.category-index ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}
+.category-index li{border-bottom:1px solid var(--border)}
+.category-index li a{min-height:52px;display:flex;align-items:center;justify-content:space-between;color:var(--foreground);text-decoration:none}
+.category-index li a:hover{color:var(--primary)}
+.category-contact{display:grid;grid-template-columns:1.1fr .9fr;align-items:stretch;background:var(--primary);color:white}
+.category-contact>img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.category-contact>div{align-self:center;padding:clamp(2rem,6vw,6rem);max-width:700px}
+.category-contact h2{color:white}
+.category-contact>div>p:not(.eyebrow){max-width:440px;color:white;margin:0 0 1.5rem}
+.category-contact .eyebrow{color:white}
+.category-home-link{display:block;width:max-content;color:white;border-color:var(--accent);margin-top:1.3rem}
+.site-footer{padding:3rem var(--gutter);background:var(--foreground);color:var(--background);display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start}
+.site-footer .brand{color:var(--background)}
+.site-footer>p{margin:0}
+.site-footer nav{grid-column:1/-1;display:flex;gap:.5rem 1.3rem;flex-wrap:wrap}
+.site-footer nav a,.site-footer>a{color:var(--background);text-decoration:none}
+.site-footer nav a:hover,.site-footer>a:hover{text-decoration:underline}
+.site-footer>a{justify-self:end}
+.photo-credits{grid-column:1/-1;font-size:.75rem;color:var(--background)}
+.photo-credits a{color:inherit}
+@media(max-width:700px){
+.category-nav{display:none}
+.category-copy{padding-bottom:3rem}
+.category-copy h1{font-size:var(--hero-mobile)}
+.category-tiles{grid-template-columns:1fr}
+.category-index{grid-template-columns:1fr}
+.category-index ul{grid-template-columns:1fr}
+.category-contact{grid-template-columns:1fr}
+.category-contact>img{min-height:280px;max-height:420px}
+.site-footer{grid-template-columns:1fr}
+.site-footer nav{grid-column:auto;display:grid;grid-template-columns:1fr 1fr}
+.site-footer>a{justify-self:start}
+.photo-credits{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){.category-tile img{transition:none}}

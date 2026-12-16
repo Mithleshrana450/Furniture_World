@@ -1,0 +1,62 @@
+[
+  {
+    "file": "images/fw-hero.webp",
+    "photographer": "Wilcle Nunes",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/interior-of-a-modern-living-room-27059629/"
+  },
+  {
+    "file": "images/fw-living.webp",
+    "photographer": "Alex Tyson",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/design-of-living-room-19980253/"
+  },
+  {
+    "file": "images/fw-bedroom.webp",
+    "photographer": "Alexander Mass",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/a-bed-or-beds-in-a-room-at-hotel-de-la-ville-27638174/"
+  },
+  {
+    "file": "images/fw-dining.webp",
+    "photographer": "Curtis Adams",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/photo-of-wooden-table-on-top-of-carpet-3935326/"
+  },
+  {
+    "file": "images/fw-office.webp",
+    "photographer": "ready made",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/brown-wooden-table-with-white-chairs-3847582/"
+  },
+  {
+    "file": "images/fw-craft.webp",
+    "photographer": "Francesco Ungaro",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/grayscale-photography-of-wood-246315/"
+  },
+  {
+    "file": "images/fw-inspire-1.webp",
+    "photographer": "Wilcle Nunes",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/a-modern-living-room-with-a-white-couch-and-a-tv-27164969/"
+  },
+  {
+    "file": "images/fw-inspire-2.webp",
+    "photographer": "Curtis Adams",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/photo-of-wooden-table-on-top-of-carpet-3935326/"
+  },
+  {
+    "file": "images/fw-inspire-3.webp",
+    "photographer": "Alexander Mass",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/a-bed-or-beds-in-a-room-at-hotel-de-la-ville-27638174/"
+  },
+  {
+    "file": "images/fw-showroom.webp",
+    "photographer": "Pixabay",
+    "provider": "pexels",
+    "source_url": "https://www.pexels.com/photo/beige-3-seat-sofa-276528/"
+  }
+]
